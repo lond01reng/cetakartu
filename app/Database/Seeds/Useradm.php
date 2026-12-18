@@ -11,7 +11,7 @@ class Useradm extends Seeder
         $uadm_data=[
             [
                 'adm_uname'  => 's03do',
-                'adm_pasw' =>'$2y$10$.RCn2XLUWzKoz1zHyaK6ael27NSDXIJRQGVBv.o9uhOO2erHtcEpO', /*lorog2022*/
+                'adm_pasw' =>'$2y$10$NcrNva.unjinEBjSza2PgeDX75lcf2H0qK/yiGZQwfVr2mQh3mlzy', /*loroG@2022*/
                 'adm_nama'  => 'SMKN Ngadirojo',
                 'adm_level'     => 'sup',
                 'adm_status'    => 'vl'

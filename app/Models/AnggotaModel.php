@@ -91,6 +91,15 @@ class AnggotaModel extends Model
         $this->where('ag_jurusan', $jurs);
         return $this->find();
     }
+    
+    public function cetakSemua($nota = null)
+    {
+      $this->orderBy('ag_jurusan', 'ASC');
+      $this->orderBy('ag_nama', 'ASC');
+      $this->where('ag_nota', $nota);
+      $this->where('ag_cetak', '1');
+      return $this->find();
+    }
     public function cetakPribadi($nota=null, $nisn=null)
     {
         $this->where('ag_nota',$nota);
@@ -109,6 +118,7 @@ class AnggotaModel extends Model
         $this->where('ag_cetak','1');
         return $this->find();
     }
+
 
     public function status_cetak($nisn=null)
     {

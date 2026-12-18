@@ -40,7 +40,9 @@ $routes->group('admin',['filter'=>'cekadmin'], static function($routes){
   // $routes->get('cetak_pribadi/(:num)/(:num)', 'Admin\Cetakkelas::pribadiPdf/$1/$2');
   $routes->get('cetak_pribadi/(:num)/(:num)/(:num)', 'Admin\Cetakkelas::pribadiPdf/$1/$2/$3');
   // $routes->get('cetak_tunggal/(:num)/(:segment)', 'Admin\Cetaktunggal::generatePdf/$1/$2');
-  $routes->get('cetak_all/(:num)', 'Admin\Cetakkelas::allpdf_pecah/$1');
+  // $routes->get('cetak_all/(:num)', 'Admin\Cetakkelas::allpdf_pecah/$1');
+  // $routes->get('cetak_semua/(:num)', 'Admin\Cetakkelas::cetakSemuaZip/$1');
+  $routes->get('cetak_zip_kelas/(:num)/(:segment)/(:num)', 'Admin\Cetakkelas::cetakKelasZip/$1/$2/$3');
 
   $routes->get('list_sekolah', 'Admin\DaftarSekolah::index');
 

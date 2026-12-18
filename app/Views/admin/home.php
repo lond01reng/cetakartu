@@ -111,6 +111,7 @@
                     ?>
                     <a href="<?=base_url('admin/cetak_kelas/'.$nt->nt_id.'/'.str_replace(' ','-',$jur->ag_jurusan).'/'.$jur->ag_klas);?>" class="btn btn-sm btn-danger" target="_blank"><i class="far fa-file-pdf"></i> <?=implode('', $matches[0]).$jur->ag_klas;?></a>
                     
+                    
                     <?php
                     
                   endforeach;
@@ -119,6 +120,32 @@
                 }
                 ?>
                 <a href="<?=base_url('admin/cetak_nota/'.$nt->nt_id);?>" class="btn btn-sm btn-success " target="_blank"><i class="far fa-file-pdf"></i> Cetak Nota</a>
+                <!-- <a href="<?= base_url('admin/cetak_semua/' . $nt->nt_id) ?>" class="btn btn-sm btn-primary">
+                  <i class="fa fa-download"></i> Cetak Semua
+                </a> -->
+                <br>
+                <?php
+                if (isset($jurs[$nt->nt_id])) {
+                  foreach ($jurs[$nt->nt_id] as $jur):
+                    $jrnick = str_replace('dan', '', $jur->ag_jurusan);
+                    preg_match_all('/\b\w/', $jrnick, $matches);
+                    $jurUrl = str_replace(' ', '-', $jur->ag_jurusan);
+                    $kodeKelas = implode('', $matches[0]) . $jur->ag_klas;
+                    ?>
+
+                    <!-- <a href="<?=base_url('admin/cetak_kelas/'.$nt->nt_id.'/'.$jurUrl.'/'.$jur->ag_klas);?>" class="btn btn-sm btn-danger" target="_blank">
+                      <i class="far fa-file-pdf"></i> <?=$kodeKelas;?>
+                    </a> -->
+
+                    <a href="<?=base_url('admin/cetak_zip_kelas/'.$nt->nt_id.'/'.$jurUrl.'/'.$jur->ag_klas);?>" class="btn btn-sm btn-primary" target="_blank">
+                      <i class="fas fa-file-archive"></i> ZIP
+                    </a>
+
+                    <?php
+                  endforeach;
+                }
+
+                ?>
               </td></tr>
               <?php endforeach; ?>
             </tbody>

@@ -14,7 +14,7 @@ class Auth extends BaseController
     }
     public function index()
     {
-        // echo password_hash(strrev('loroG2022'),PASSWORD_BCRYPT);
+        //  echo password_hash(strrev('loroG@2022'),PASSWORD_BCRYPT);
         return view('auth');
     }
 
