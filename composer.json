@@ -12,13 +12,13 @@
     "require": {
         "php": "^7.4 || ^8.0",
         "almasaeed2010/adminlte": "~3.2",
-        "codeigniter4/framework": "^4.6.2",
-        "tecnickcom/tcpdf": "^6.8.0"
+        "codeigniter4/framework": "^4.7.7",
+        "tecnickcom/tcpdf": "^7.0"
     },
     "require-dev": {
         "fakerphp/faker": "^1.9",
         "mikey179/vfsstream": "^1.6",
-        "phpunit/phpunit": "^9.1"
+        "phpunit/phpunit": "^9.6.33"
     },
     "autoload": {
         "exclude-from-classmap": [
